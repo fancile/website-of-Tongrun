@@ -208,11 +208,9 @@ section{padding:50px 0}.heading{display:block}.heading p{margin-top:15px}
   <h3 id="dialog-title">合作咨询</h3>
   <p class="note">对应业务联系窗口</p>
   <dl>
-    <div><dt>联系人</dt><dd>x</dd></div>
-    <div><dt>联系电话</dt><dd>x</dd></div>
-    <div><dt>微信</dt><dd>x</dd></div>
+    <div><dt>联系人</dt><dd id="contact-person">陆继瑞</dd></div>
+    <div><dt>联系电话</dt><dd><a id="contact-phone" href="tel:15546005713">15546005713</a></dd></div>
   </dl>
-  <p class="note">基础版预览：联系方式暂用 x 占位，填写后可开放拨号与微信复制功能。</p>
 </dialog>
 <script>
 const logoPath = "file:///C:/Users/Lenovo/Desktop/新建文件夹/微信图片_2026-12-01_104254_523.jpg";
@@ -345,8 +343,8 @@ html[lang="en"] .card, html[lang="en"] .stat { overflow-wrap:anywhere; }
   bind("#contact h2", "Let's Bring Your Plans to Life");
   bind("#contact .wrap > p", "Choose your area of interest to view the relevant contact.");
   bind("footer span", ["Heilongjiang Tongrun Culture Media Co., Ltd.", "Room 2408, Fust Building, 242 Hongqi Street, Nangang District, Harbin, China"]);
-  bind("#contact-dialog .note", ["Your contact for this service", "Preview version: contact details are shown as x. Calling and WeChat copying can be enabled once real details are added."]);
-  bind("#contact-dialog dt", ["Contact Person", "Phone", "WeChat"]);
+  bind("#contact-dialog .note", "Your contact for this service");
+  bind("#contact-dialog dt", ["Contact Person", "Phone"]);
   bindAttribute(".brand", "aria-label", "Tongrove Media home");
   bindAttribute("nav", "aria-label", "Main navigation");
   bindAttribute(".stats", "aria-label", "Company resources");
@@ -380,6 +378,14 @@ html[lang="en"] .card, html[lang="en"] .stat { overflow-wrap:anywhere; }
     document.getElementById("dialog-title").textContent = currentLanguage === "en"
       ? (contactTitles.get(currentContact) || "Partnership Enquiry")
       : (currentContact || "合作咨询");
+    const liveCommerce = ["直播电商运营", "直播电商业务合作", "吴敏 · 主播合作", "王睿 · 主播合作"].includes(currentContact);
+    const person = liveCommerce
+      ? { zh: "杜森", en: "Du Sen", phone: "18686821116" }
+      : { zh: "陆继瑞", en: "Lu Jirui", phone: "15546005713" };
+    document.getElementById("contact-person").textContent = currentLanguage === "en" ? person.en : person.zh;
+    const phone = document.getElementById("contact-phone");
+    phone.textContent = person.phone;
+    phone.setAttribute("href", "tel:" + person.phone);
   }
   function changeLanguage(language) {
     currentLanguage = language;
