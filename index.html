@@ -380,8 +380,8 @@ html[lang="en"] .card, html[lang="en"] .stat { overflow-wrap:anywhere; }
       : (currentContact || "合作咨询");
     const liveCommerce = ["直播电商运营", "直播电商业务合作", "吴敏 · 主播合作", "王睿 · 主播合作"].includes(currentContact);
     const person = liveCommerce
-      ? { zh: "杜森", en: "Du Sen", phone: "18686821116" }
-      : { zh: "陆继瑞", en: "Lu Jirui", phone: "15546005713" };
+      ? { zh: "杜经理", en: "Manager Du", phone: "18686821116" }
+      : { zh: "陆经理", en: "Manager Lu", phone: "15546005713" };
     document.getElementById("contact-person").textContent = currentLanguage === "en" ? person.en : person.zh;
     const phone = document.getElementById("contact-phone");
     phone.textContent = person.phone;
