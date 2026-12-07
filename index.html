@@ -61,9 +61,15 @@ h3{font-size:22px;margin:12px 0}
 .team .btn{width:100%;font-size:14px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
 .about p{color:var(--muted)}
-.quote{padding:45px;border-radius:16px;background:var(--blue);color:white}
-.quote strong{display:block;font-size:32px;line-height:1.7}
-.quote p{color:#bdd5e8;margin-bottom:0}
+.about-video{
+  display:block;
+  width:100%;
+  min-width:0;
+  aspect-ratio:16/9;
+  object-fit:contain;
+  border-radius:16px;
+  background:#000;
+}
 .contact{background:linear-gradient(110deg,#063063,#007f8d);color:white}
 .contact p{color:#c8e2e9}
 .choices{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
@@ -89,7 +95,6 @@ nav{gap:14px}nav a:nth-child(-n+2){display:none}
 section{padding:50px 0}.heading{display:block}.heading p{margin-top:15px}
 .grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr);gap:20px}
 .stat:nth-child(2){border:0}.stat strong{font-size:28px}h2{font-size:28px}
-.quote{padding:30px}.quote strong{font-size:28px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service{transition:none}}
 </style>
@@ -181,10 +186,12 @@ section{padding:50px 0}.heading{display:block}.heading p{margin-top:15px}
         <p>围绕品牌策划、内容生产、渠道销售、供应链协同、文创开发与数字技术，
         为客户提供可落地的一体化服务。</p>
       </div>
-      <div class="quote">
-        <strong>栽桐引凤<br>润物共生</strong>
-        <p>以专业策划、优质内容与落地运营，助力黑土地好物走向全国。</p>
-      </div>
+      <video id="about-video" class="about-video"
+             muted playsinline preload="metadata"
+             aria-label="桐润文化传媒企业走访视频">
+        <source src="./video/课后实践-走访企业.mp4" type="video/mp4">
+        您的浏览器不支持视频播放。
+      </video>
     </div>
   </section>
   <section id="contact" class="contact">
@@ -258,6 +265,28 @@ dialog.addEventListener("click", event => {
   if (event.clientX < box.left || event.clientX > box.right ||
       event.clientY < box.top || event.clientY > box.bottom) dialog.close();
 });
+const aboutVideo = document.getElementById("about-video");
+let aboutVideoVisible = false;
+aboutVideo.muted = true;
+
+function updateAboutVideo() {
+  if (aboutVideoVisible && !document.hidden) {
+    aboutVideo.play().catch(() => {
+      // 如果浏览器限制自动播放，显示手动播放控件。
+      aboutVideo.controls = true;
+    });
+  } else {
+    aboutVideo.pause();
+  }
+}
+
+const aboutVideoObserver = new IntersectionObserver(([entry]) => {
+  aboutVideoVisible = entry.isIntersecting && entry.intersectionRatio >= 0.25;
+  updateAboutVideo();
+}, { threshold: [0, 0.25] });
+
+aboutVideoObserver.observe(aboutVideo);
+document.addEventListener("visibilitychange", updateAboutVideo);
 </script>
 <style>
 .language-switch { display:flex; gap:4px; flex-shrink:0; padding:4px; border:1px solid #dce6ed; border-radius:8px; }
@@ -336,10 +365,6 @@ html[lang="en"] .card, html[lang="en"] .stat { overflow-wrap:anywhere; }
     "Heilongjiang Tongrun Culture Media Co., Ltd. focuses on brand marketing for Northeast China's agricultural specialties and agricultural digitalization, integrating creativity, new media and technology across the agricultural value chain.",
     "We provide practical, integrated services spanning brand strategy, content production, sales channels, supply chain coordination, cultural products and digital technology."
   ]);
-  bindFirstText(".quote strong", "Attract talent.");
-  const quoteText = document.querySelector(".quote strong").lastChild;
-  translations.push({ node: quoteText, zh: quoteText.textContent, en: "Grow together." });
-  bind(".quote p", "Helping quality products from Northeast China's black-soil region reach customers nationwide through strategy, content and hands-on operations.");
   bind("#contact h2", "Let's Bring Your Plans to Life");
   bind("#contact .wrap > p", "Choose your area of interest to view the relevant contact.");
   bind("footer span", ["Heilongjiang Tongrun Culture Media Co., Ltd.", "Tongrun Media, 7th Floor, No. 55 Haxi Street, Nangang District, Harbin, Heilongjiang Province, China"]);
