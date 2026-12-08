@@ -5,10 +5,10 @@ window.SITE_CONTENT_EN = {
     headline: "Make great content seen. Take great brands further.",
     positioning: "Integrated agricultural brand marketing and digital services for Northeast China",
     slogan: "Attract talent. Grow together.",
-    introduction: "Rooted in Northeast China's agricultural sector, Tongrove brings brand marketing, creativity, new media and digital technology together across the agricultural value chain.",
-    description: "From brand strategy and content to commerce, cultural products, traceability, agricultural data and supply chain coordination, we help producers, agricultural businesses and brands connect their stories with customers.",
+    introduction: "Heilongjiang Tongrun Culture Media Co., Ltd. specializes in Northeast China's agricultural sector. Rooted in Heilongjiang's agricultural resources, we provide brand marketing and agricultural digital services for government agricultural departments, agricultural businesses, cooperatives and partner organizations.",
+    description: "We bring creativity, new media and digital technology into project delivery. Through content, talent development and industry collaboration, we connect quality agricultural products with consumers and support the growth of regional brands.",
     mission: "Connect Heilongjiang's agricultural resources with consumers nationwide through distinctive brands, quality content, sales channels and digital services.",
-    vision: "Build a locally rooted, professional and practical agricultural brand marketing and digital services business through continuous improvement in strategy, content, commerce and technology.",
+    vision: "Rooted in Northeast China, we aim to keep strengthening our content operations, talent development, industry collaboration and digital services, connecting Heilongjiang's agricultural resources and local talent with consumers nationwide.",
     values: ["Culture", "Technology", "Practical impact", "Innovation", "Integrity", "Collaboration", "Shared growth"],
     resources: [
       {value:"400 m²",label:"Brand operations center"},
@@ -110,7 +110,7 @@ window.SITE_CONTENT_EN = {
   contact:{person:"Manager Lu",phone:"15546005713",livePerson:"Manager Du",livePhone:"18686821116",address:"Tongrun Media, 7th Floor, No. 55 Haxi Street, Nangang District, Harbin, Heilongjiang, China"},
   aboutDetails: {
     background:"The company was jointly established by local specialists in brand strategy, new media operations and agricultural services, focusing on Heilongjiang's agricultural brands and digital development.",
-    teamBackground:"The core team combines experience in agricultural branding, creative production, commerce, cultural products, traceability, agricultural data and supply chain coordination, supported by practical project delivery and cross-sector resources.",
+    teamBackground:"Our core team combines experience in brand strategy, content production, live commerce and agricultural services. We deliver short video and livestream projects, train public-sector and business teams, develop local creators and hosts, and connect industry partners, with branding, cultural creativity and digital services supporting project delivery.",
     serviceSystem:["Brand strategy","Content","Sales channels","Supply coordination","Cultural value","Digital services"],
     resourceDetails:[
       {title:"400 m² brand operations center",description:"A base for brand strategy, creative content and project coordination."},
