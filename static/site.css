@@ -22,6 +22,22 @@
 
 /* Core services: full-width introduction, grouped cards and a shared footer. */
 .core-jump{margin-bottom:44px}
+.home-business{scroll-margin-top:100px}
+.home-business-grid,.home-pathways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.home-business-card{display:flex;flex-direction:column;min-width:0;padding:30px 32px;border:1px solid var(--line);border-radius:16px;background:white;transition:border-color .2s,box-shadow .2s}
+.home-business-card:hover{border-color:var(--teal);box-shadow:0 10px 30px #062b640a}
+.home-business-number{font-size:14px;font-weight:800;color:var(--teal);letter-spacing:.08em;margin-bottom:18px}
+.home-business-card h3{font-size:24px;line-height:1.5;color:var(--navy);margin-bottom:14px}
+.home-business-card p{font-size:15px;color:var(--muted);margin-bottom:24px}
+.home-business-link{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;font-weight:700;color:var(--teal);margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.home-support{margin-top:28px;padding:28px 32px;border-radius:14px;background:var(--pale)}
+.home-support h3{font-size:21px;margin-bottom:18px}
+.home-support-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.home-support-links a{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;color:var(--navy);padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:white}
+.home-support-links a:hover{border-color:var(--teal);color:var(--teal)}
+.home-support-links a span{flex-shrink:0;color:var(--teal)}
+@media(max-width:900px){.home-support-links{grid-template-columns:repeat(2,minmax(0,1fr))}.home-business-card{padding:26px}}
+@media(max-width:680px){.home-business-grid,.home-pathways{grid-template-columns:1fr;gap:16px}.home-business-card{padding:24px}.home-business-card h3{font-size:21px}.home-support{padding:24px 20px}.home-support h3{font-size:19px}.home-support-links{grid-template-columns:1fr}.home-business{scroll-margin-top:85px}}
 .core-service{padding:0 0 48px;margin-bottom:48px;border-bottom:1px solid var(--line);scroll-margin-top:120px}
 .core-service:last-child{margin-bottom:0;padding-bottom:0;border-bottom:0}
 .service-alias{display:block;height:0;scroll-margin-top:120px}

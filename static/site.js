@@ -8,7 +8,15 @@
       titles: ["桐润文化传媒 · 以内容赋能品牌增长", "关于桐润 · 桐润文化传媒", "服务业务 · 桐润文化传媒", "专业主播团队 · 桐润文化传媒", "联系合作 · 桐润文化传媒"],
       menu: "菜单", skip: "跳至正文", mainNav: "主导航", back: "返回顶部", home: "首页",
       heroTop: "扎根黑土地 · 连接新机遇", heroA: "让好内容被看见", heroB: "让好品牌走得更远",
-      heroText: "立足龙江，连接全国。以品牌策划、内容创制与直播电商，为企业提供从品牌表达、市场传播到销售转化的一体化服务。",
+      heroText: "立足龙江，连接全国。围绕短视频与直播运营、政企培训、达人主播孵化、供应链及异业合作，为政府部门、涉农企业与合作社提供内容传播、人才培养和产销协同服务。",
+      homeCoreTitle: "四大核心业务", homeCoreAction: "了解四大业务", homeDetails: "了解业务详情",
+      homeSupportTitle: "四项配套支撑，让项目落地更完整",
+      homeBriefs: {
+        commerce: "从内容策划、拍摄剪辑到账号运营与直播执行，连接产品传播与线上销售。",
+        training: "面向政府部门、企事业单位与合作社，以课程讲解和实战演练提升新媒体与电商能力。",
+        incubation: "从人才发掘、人设定位到内容指导和直播训练，培养懂农业、懂产品的本土达人主播。",
+        "supply-chain": "对接产地、仓储物流与销售渠道，联动农文旅及品牌资源，开展联合营销与项目共建。"
+      },
       contact: "联系合作", explore: "探索我们的服务", learn: "了解桐润", meet: "认识主播团队",
       pathways: "从认识桐润，到携手合作", pathwaysText: "了解我们如何把品牌、内容与市场连接起来。",
       aboutBrief: "扎根龙江，深耕东北农特产品领域，将文化创意与数字技术融入农业产业链。",
@@ -28,7 +36,15 @@
       titles: ["Tongrove Media · Growing Brands Through Content", "About · Tongrove Media", "Services · Tongrove Media", "Our Team · Tongrove Media", "Contact · Tongrove Media"],
       menu: "Menu", skip: "Skip to content", mainNav: "Main navigation", back: "Back to top", home: "Home",
       heroTop: "ROOTED LOCALLY · CONNECTED NATIONWIDE", heroA: "Make great content seen.", heroB: "Take great brands further.",
-      heroText: "Based in Heilongjiang, we combine brand strategy, creative content and live commerce to turn brand stories into market reach and sales.",
+      heroText: "Based in Heilongjiang and connected nationwide, we bring together short video and live commerce operations, public-sector and business training, creator and host development, supply chains and cross-sector partnerships. We help government departments, agricultural businesses and cooperatives communicate, develop talent and connect production with sales.",
+      homeCoreTitle: "Four core business areas", homeCoreAction: "Explore our four core areas", homeDetails: "Explore this service",
+      homeSupportTitle: "Four supporting services to help projects take shape",
+      homeBriefs: {
+        commerce: "From content planning, filming and editing to account management and livestream delivery, connect product stories with online sales.",
+        training: "Practical courses and hands-on exercises build media and commerce skills for government departments, public institutions, businesses and cooperatives.",
+        incubation: "Discover local talent and develop positioning, content and livestream skills to nurture creators and hosts who understand agriculture and products.",
+        "supply-chain": "Connect producers, warehousing, logistics and sales channels with agriculture, tourism, culture and brand partners for joint marketing and shared projects."
+      },
       contact: "Get in touch", explore: "Explore our services", learn: "Discover Tongrove", meet: "Meet our hosts",
       pathways: "Get to know your next creative partner", pathwaysText: "Discover how we connect brands, content and markets.",
       aboutBrief: "Rooted in Northeast China's agricultural sector, we bring creativity and digital services into the agricultural value chain.",
@@ -71,10 +87,10 @@
     const pageHero = (eyebrow,title,text,extra="") => `<section class="page-hero"><div class="wrap"><div class="breadcrumbs"><a href="${href("index")}">${u.home}</a><span aria-hidden="true">/</span><span>${u.nav[routes.indexOf(page)]}</span></div><span class="eyebrow">${eyebrow}</span><h1>${esc(title)}</h1><p class="lead">${esc(text)}</p>${extra}</div></section>`;
     let main = "";
     if (page === "index") {
-      main = `<section class="hero"><div class="wrap hero-inner"><div><span class="eyebrow">${u.heroTop}</span><h1>${u.heroA}<br><span>${u.heroB}</span></h1><p class="lead">${u.heroText}</p><div class="actions"><a class="btn light" href="${href("contact")}">${u.ctaButton}</a><a class="btn ghost" href="${href("services")}">${u.explore}</a></div><div class="hero-kicker">${esc(d.company.positioning)}</div></div><figure class="logo-panel"><img src="../logo.jpg" alt="TONGROVE" width="320" height="300" fetchpriority="high"><figcaption>${esc(d.company.slogan)}</figcaption></figure></div></section>${stats()}
-      <section class="section"><div class="wrap">${heading("DISCOVER TONGROVE",u.pathways,u.pathwaysText)}<div class="grid">
+      main = `<section class="hero"><div class="wrap hero-inner"><div><span class="eyebrow">${u.heroTop}</span><h1>${u.heroA}<br><span>${u.heroB}</span></h1><p class="lead">${u.heroText}</p><div class="actions"><a class="btn light" href="#home-core-services">${u.homeCoreAction}</a><a class="btn ghost" href="${href("contact")}">${u.contact}</a></div><div class="hero-kicker">${esc(d.company.positioning)}</div></div><figure class="logo-panel"><img src="../logo.jpg" alt="TONGROVE" width="320" height="300" fetchpriority="high"><figcaption>${esc(d.company.slogan)}</figcaption></figure></div></section>${stats()}
+      <section class="section home-business" id="home-core-services"><div class="wrap">${heading("CORE BUSINESS",u.homeCoreTitle)}<div class="home-business-grid">${d.serviceGroups[0].serviceIds.map((id,index)=>{const s=d.services.find(s=>s.id===id);return `<a class="home-business-card" href="${href("services")}#${id}"><span class="home-business-number">${String(index+1).padStart(2,"0")}</span><h3>${esc(s.title)}</h3><p>${esc(u.homeBriefs[id])}</p><span class="home-business-link">${u.homeDetails}<span aria-hidden="true">→</span></span></a>`;}).join("")}</div><div class="home-support"><h3>${u.homeSupportTitle}</h3><div class="home-support-links">${d.serviceGroups[1].serviceIds.map(id=>`<a href="${href("services")}#${id}">${esc(d.services.find(s=>s.id===id).title)} <span aria-hidden="true">↗</span></a>`).join("")}</div></div></div></section>
+      <section class="section tint"><div class="wrap">${heading("DISCOVER TONGROVE",u.pathways,u.pathwaysText)}<div class="home-pathways">
       <article class="gateway">${icon("about")}<h3>${u.nav[1]}</h3><p>${u.aboutBrief}</p><a class="text-link" href="${href("about")}">${u.learn}</a></article>
-      <article class="gateway">${icon("brand")}<h3>${u.nav[2]}</h3><p>${u.serviceBrief}</p><a class="text-link" href="${href("services")}">${u.explore}</a></article>
       <article class="gateway"><div class="mini-portraits">${portraits.map((p,i)=>`<img src="../assets/${p}.jpg" alt="${esc(d.team.members[i].name)}" width="48" height="48" loading="lazy">`).join("")}</div><h3>${u.nav[3]}</h3><p>${u.teamBrief}</p><a class="text-link" href="${href("team")}">${u.meet}</a></article>
       </div></div></section>${cta()}`;
     } else if (page === "about") {
