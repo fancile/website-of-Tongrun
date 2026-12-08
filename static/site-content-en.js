@@ -25,13 +25,13 @@ window.SITE_CONTENT_EN = {
   services: [
     {
       "id": "commerce",
-      "title": "Short video & live commerce operations",
-      "description": "Content planning, filming, editing, account management, professional hosts and livestream delivery built around agricultural origins, product strengths and regional culture. Coordinated stores across platforms connect content with sales."
+      "title": "Content & live commerce operations",
+      "description": "Create short videos, promotional films and visual assets around agricultural origins, product strengths and regional culture. Account management, regular livestreams, agricultural product events and coordinated stores connect content with sales."
     },
     {
       "id": "training",
-      "title": "Short video & commerce training for public organizations and businesses",
-      "description": "Training in short video creation, account management and live commerce for government agricultural departments, public institutions, agricultural businesses and cooperatives. Theory and hands-on practice help teams manage their own communications and online operations."
+      "title": "New media talent training",
+      "description": "Short video, account management and live commerce training for government agricultural departments, public institutions, agricultural businesses, cooperatives and university students involved in rural livestreaming. Audience-specific courses combine theory with practical exercises."
     },
     {
       "id": "incubation",
@@ -40,8 +40,8 @@ window.SITE_CONTENT_EN = {
     },
     {
       "id": "supply-chain",
-      "title": "Supply chain integration & cross-sector partnerships",
-      "description": "Connect producers, warehousing, logistics and sales channels, coordinating product selection, quality control, shipping and fulfillment. Work with government organizations, agricultural businesses, tourism and cultural organizations, and platforms on joint marketing, channel partnerships and shared projects."
+      "title": "Supply chain integration & channel distribution",
+      "description": "Coordinate agricultural sourcing, warehousing, logistics and sales, supporting product selection, quality control, shipping and fulfillment. Together with our strategic partner Yungu Supply Chain, we support direct sourcing, warehousing, logistics, quality traceability and channel distribution for live commerce projects."
     },
     {
       "id": "brand",
@@ -62,13 +62,34 @@ window.SITE_CONTENT_EN = {
       "id": "agricultural-data",
       "title": "Agricultural data services",
       "description": "Collect and analyze agricultural data and provide industry reference information to support agricultural operations and industry decisions."
+    },
+    {
+      "id": "partnership",
+      "title": "Cross-sector partnerships & agritourism",
+      "description": "Connect government organizations, agricultural businesses, tourism and cultural organizations, and platforms through regional brands, agriculture, culture and tourism projects, joint marketing and shared initiatives."
+    },
+    {
+      "id": "brand-digital",
+      "title": "Brand & digital technology support",
+      "description": "Brand strategy, cultural product development, digital traceability and agricultural data provide branding, creative and technology support for our core business."
     }
   ],
+
+  businessFlow: {
+    "title": "Connect content with sales through coordinated delivery",
+    "steps": [
+      "Content discovery",
+      "Talent support",
+      "Supply & fulfillment",
+      "Channel sales"
+    ]
+  },
+
   serviceGroups: [
     {
       "id": "core-services",
       "title": "Four core business areas",
-      "description": "Our current business priorities span content operations, talent development and industry partnerships.",
+      "description": "Our core business connects content, talent, product supply and sales channels.",
       "serviceIds": [
         "commerce",
         "training",
@@ -78,17 +99,32 @@ window.SITE_CONTENT_EN = {
     },
     {
       "id": "support-services",
-      "title": "Four supporting services",
-      "description": "Brand strategy, cultural creativity and digital technology support the needs of our core business projects.",
+      "title": "Two supporting systems",
+      "description": "Cross-sector partnerships, agritourism, branding and digital technology support practical delivery.",
       "serviceIds": [
-        "brand",
-        "culture",
-        "traceability",
-        "agricultural-data"
+        "partnership",
+        "brand-digital"
       ]
     }
   ],
-  cooperationScenarios: ["Regional agricultural brands", "Brand development", "Short video production", "Live commerce", "Cultural products", "Traceability applications", "Agricultural data", "Supply chain coordination", "Public-sector & business media and commerce training", "Creator & host development", "Agriculture, culture & tourism", "Joint marketing & channel partnerships"],
+
+  cooperationScenarios: [
+    "Regional agricultural brands",
+    "Brand development",
+    "Short video production",
+    "Live commerce",
+    "Cultural products",
+    "Traceability applications",
+    "Agricultural data",
+    "Supply chain coordination",
+    "Public-sector & business media and commerce training",
+    "Creator & host development",
+    "Agriculture, culture & tourism",
+    "Joint marketing & channel partnerships",
+    "University student rural livestream training",
+    "Direct sourcing & channel distribution"
+  ],
+
   team: {
     introduction: "Experienced media presenters and commerce hosts bring expertise in baby products, jewelry, beverages and food, supporting brands from content planning to live presentation and operations.",
     platforms:["Douyin","Kuaishou","WeChat Channels","Taobao"],
@@ -109,58 +145,112 @@ window.SITE_CONTENT_EN = {
   },
   contact:{person:"Manager Lu",phone:"15546005713",livePerson:"Manager Du",livePhone:"18686821116",address:"Tongrun Media, 7th Floor, No. 55 Haxi Street, Nangang District, Harbin, Heilongjiang, China"},
   aboutDetails: {
-    background:"The company was jointly established by local specialists in brand strategy, new media operations and agricultural services, focusing on Heilongjiang's agricultural brands and digital development.",
-    teamBackground:"Our core team combines experience in brand strategy, content production, live commerce and agricultural services. We deliver short video and livestream projects, train public-sector and business teams, develop local creators and hosts, and connect industry partners, with branding, cultural creativity and digital services supporting project delivery.",
-    serviceSystem:["Brand strategy","Content","Sales channels","Supply coordination","Cultural value","Digital services"],
-    resourceDetails:[
-      {title:"400 m² brand operations center",description:"A base for brand strategy, creative content and project coordination."},
-      {title:"1,700 m² livestreaming base",description:"Live production space supporting multiple categories and sessions."},
-      {title:"12 signed creators & hosts",description:"Supporting content discovery, product communication and live commerce."},
-      {title:"14 local businesses served",description:"Experience working with local agricultural and technology businesses."}
+    "background": "The company was jointly established by local specialists in brand strategy, new media operations and agricultural services, focusing on Heilongjiang's agricultural brands and digital development.",
+    "teamBackground": "Our core team combines experience in brand strategy, content production, live commerce and agricultural services. We deliver short video and livestream projects, train public-sector and business teams, develop local creators and hosts, and connect industry partners, with branding, cultural creativity and digital services supporting project delivery.",
+    "serviceSystem": [
+      "Brand strategy",
+      "Content",
+      "Sales channels",
+      "Supply coordination",
+      "Cultural value",
+      "Digital services"
     ],
-    operatingPhilosophy:[
-      {title:"Creativity",description:"Bring regional culture and product character into distinctive brand expression."},
-      {title:"Quality content",description:"Connect brands with national audiences through content and new media."},
-      {title:"Sales channels",description:"Coordinate communication, live commerce and channels from discovery to purchase."},
-      {title:"Digital technology",description:"Support agricultural operations through traceability and data services."},
-      {title:"Resource coordination",description:"Connect brands, producers and markets to help projects move forward."}
+    "resourceDetails": [
+      {
+        "title": "400 m² brand operations center",
+        "description": "A base for brand strategy, creative content and project coordination."
+      },
+      {
+        "title": "1,700 m² livestreaming base",
+        "description": "Live production space supporting multiple categories and sessions."
+      },
+      {
+        "title": "12 signed creators & hosts",
+        "description": "Supporting content discovery, product communication and live commerce."
+      },
+      {
+        "title": "14 local businesses served",
+        "description": "Experience working with local agricultural and technology businesses."
+      }
     ],
-    servicePrinciples:["Practical plans","Distinctive quality content","Conversion-focused operations","Technology suited to real needs","Long-term shared growth"]
+    "operatingPhilosophy": [
+      {
+        "title": "Creativity",
+        "description": "Bring regional culture and product character into distinctive brand expression."
+      },
+      {
+        "title": "Quality content",
+        "description": "Connect brands with national audiences through content and new media."
+      },
+      {
+        "title": "Sales channels",
+        "description": "Coordinate communication, live commerce and channels from discovery to purchase."
+      },
+      {
+        "title": "Digital technology",
+        "description": "Support agricultural operations through traceability and data services."
+      },
+      {
+        "title": "Resource coordination",
+        "description": "Connect brands, producers and markets to help projects move forward."
+      }
+    ],
+    "servicePrinciples": [
+      "Practical plans",
+      "Distinctive quality content",
+      "Conversion-focused operations",
+      "Technology suited to real needs",
+      "Long-term shared growth"
+    ],
+    "featuredBrand": {
+      "title": "Our featured brand",
+      "name": "黑土臻选",
+      "description": "Heitu Zhenxuan (黑土臻选) is an agricultural product brand promoted by Heilongjiang Tongrun Culture Media Co., Ltd. Its mission is to bring quality products from the region's black soil to consumers nationwide, connecting Heilongjiang's agricultural resources with the national market."
+    }
   },
+
   serviceDetails: {
     "training": {
-      "heading": "Put media and commerce skills into practice",
+      "heading": "New media talent training",
       "items": [
-        "Short video scripting, filming and editing",
-        "Social media account management and brand communication",
-        "Livestream setup and agricultural product presentation",
-        "Platform rules and commerce fundamentals",
-        "Hands-on exercises based on agricultural scenarios"
+        "For agricultural departments and public institutions",
+        "Short video creation, account management and brand communication",
+        "Theory and hands-on exercises grounded in regional agriculture",
+        "For agricultural businesses and cooperatives",
+        "Livestream setup, agricultural product presentation and commerce fundamentals",
+        "Practice shaped around product promotion and online operations",
+        "For university students and emerging local media talent",
+        "Scripting, filming, editing and account management fundamentals",
+        "Platform rules and livestream practice in agricultural settings"
       ],
       "relatedScenarios": [
-        "Public-sector & business media training",
-        "Commerce training for cooperatives",
-        "Local workforce development"
+        "Government & public institutions",
+        "Businesses & cooperatives",
+        "University students in rural livestreaming"
       ],
       "groups": [
         {
-          "title": "Content creation courses",
+          "title": "Government & public institutions",
           "items": [
-            "Short video scripting, filming and editing",
-            "Social media account management and brand communication"
+            "For agricultural departments and public institutions",
+            "Short video creation, account management and brand communication",
+            "Theory and hands-on exercises grounded in regional agriculture"
           ]
         },
         {
-          "title": "Livestream & commerce courses",
+          "title": "Businesses & cooperatives",
           "items": [
-            "Livestream setup and agricultural product presentation",
-            "Platform rules and commerce fundamentals"
+            "For agricultural businesses and cooperatives",
+            "Livestream setup, agricultural product presentation and commerce fundamentals",
+            "Practice shaped around product promotion and online operations"
           ]
         },
         {
-          "title": "Hands-on practice",
+          "title": "University students in rural livestreaming",
           "items": [
-            "Hands-on exercises based on agricultural scenarios"
+            "For university students and emerging local media talent",
+            "Scripting, filming, editing and account management fundamentals",
+            "Platform rules and livestream practice in agricultural settings"
           ]
         }
       ]
@@ -222,13 +312,15 @@ window.SITE_CONTENT_EN = {
         "Creative brand content",
         "Visual communication assets",
         "Content shaped around products and brand needs",
+        "Promotional film planning and production",
         "Short video filming, editing and account management",
+        "Brand channels and new account launches",
+        "Coordinated multi-platform stores and channels",
         "Livestream content and scripts",
         "Professional on-camera hosts",
         "Audience interactions and promotions",
-        "Brand channels and new account launches",
         "Brand events and campaigns",
-        "Coordinated multi-platform stores and channels"
+        "Regular livestreams and agricultural product events"
       ],
       "platforms": [
         "Douyin",
@@ -248,7 +340,8 @@ window.SITE_CONTENT_EN = {
             "Short video planning and production",
             "Creative brand content",
             "Visual communication assets",
-            "Content shaped around products and brand needs"
+            "Content shaped around products and brand needs",
+            "Promotional film planning and production"
           ]
         },
         {
@@ -265,7 +358,8 @@ window.SITE_CONTENT_EN = {
             "Livestream content and scripts",
             "Professional on-camera hosts",
             "Audience interactions and promotions",
-            "Brand events and campaigns"
+            "Brand events and campaigns",
+            "Regular livestreams and agricultural product events"
           ]
         }
       ]
@@ -305,55 +399,70 @@ window.SITE_CONTENT_EN = {
       ]
     },
     "supply-chain": {
-      "heading": "Connect producers, channels and partners to deliver shared projects",
+      "heading": "Supply chain integration & channel distribution",
       "items": [
-        "Producer resource coordination",
-        "Warehousing and logistics connections",
-        "Sales-side coordination",
-        "Supply chain support for regional agricultural products",
-        "Product selection, quality control, shipping and fulfillment coordination",
-        "Regional agricultural brand partnerships",
-        "Agriculture, culture and tourism projects",
-        "Joint cultural product development",
-        "Joint marketing campaign planning",
-        "Channel resource sharing and collaborative projects"
+        "Connections with Heilongjiang producers",
+        "Direct sourcing and livestream product selection",
+        "Product selection and quality control support",
+        "Warehousing and logistics coordination",
+        "Shipping and fulfillment support",
+        "Quality control and traceability support",
+        "Sales channel connections",
+        "Channel distribution coordination",
+        "End-to-end support with strategic partner Yungu Supply Chain"
       ],
       "relatedScenarios": [
-        "Supply chain coordination",
-        "Agriculture, culture & tourism",
-        "Joint marketing",
-        "Channel partnerships",
-        "Shared projects"
+        "Sourcing & product supply",
+        "Warehousing & fulfillment",
+        "Distribution & partnerships"
       ],
       "groups": [
         {
-          "title": "Supply chain coordination",
+          "title": "Sourcing & product supply",
           "items": [
-            "Producer resource coordination",
-            "Warehousing and logistics connections",
-            "Supply chain support for regional agricultural products",
-            "Product selection, quality control, shipping and fulfillment coordination"
+            "Connections with Heilongjiang producers",
+            "Direct sourcing and livestream product selection",
+            "Product selection and quality control support"
           ]
         },
         {
-          "title": "Shared industry projects",
+          "title": "Warehousing & fulfillment",
           "items": [
-            "Regional agricultural brand partnerships",
-            "Agriculture, culture and tourism projects",
-            "Joint cultural product development"
+            "Warehousing and logistics coordination",
+            "Shipping and fulfillment support",
+            "Quality control and traceability support"
           ]
         },
         {
-          "title": "Channels & joint marketing",
+          "title": "Distribution & partnerships",
           "items": [
-            "Sales-side coordination",
-            "Joint marketing campaign planning",
-            "Channel resource sharing and collaborative projects"
+            "Sales channel connections",
+            "Channel distribution coordination",
+            "End-to-end support with strategic partner Yungu Supply Chain"
           ]
         }
       ]
+    },
+    "partnership": {
+      "items": [
+        "Regional agricultural brand partnerships",
+        "Agriculture, culture and tourism projects",
+        "Cultural product collaborations",
+        "Joint marketing campaigns",
+        "Channel sharing and collaborative projects"
+      ]
+    },
+    "brand-digital": {
+      "items": [],
+      "capabilityIds": [
+        "brand",
+        "culture",
+        "traceability",
+        "agricultural-data"
+      ]
     }
   },
+
   anchorDetails:[
     {name:"Miaomiao",responsibilities:["Lead the company's live commerce business","Plan content and coordinate production","Present on camera","Apply media experience to content quality and presentation"],professionalBackground:["Former Harbin TV presenter","Director","Producer"]},
     {name:"Wu Min",education:"Bachelor's degree in Broadcasting, Heilongjiang University",strengths:["Composed presentation","Live audience engagement","Business discussions and event planning","Baby products, gold jewelry and beverage livestreams","Author interviews and educational books"],interviewExperience:"Experience conducting interviews at the Harbin International Economic and Trade Fair and cultural expos, including conversations with children's authors Cao Wenfang, An Wulin, Zhang Guolong and Wu Meizhen.",career:[
