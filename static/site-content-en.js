@@ -23,15 +23,72 @@ window.SITE_CONTENT_EN = {
     ]
   },
   services: [
-    {id:"brand",title:"Brand strategy",description:"Positioning, identity development and agricultural brand IP that give products a clear, consistent market presence."},
-    {id:"content",title:"Creative content",description:"Short videos, creative storytelling and visual assets that communicate product value and brand identity."},
-    {id:"commerce",title:"Omnichannel commerce",description:"Professional hosts, livestream planning and coordinated store operations for brand channels, new accounts and special events."},
-    {id:"culture",title:"Cultural product development",description:"Distinctive branded products inspired by regional culture and agricultural specialties."},
-    {id:"traceability",title:"Digital traceability",description:"Technology promotion and practical traceability applications that help customers understand and trust agricultural products."},
-    {id:"agricultural-data",title:"Agricultural data services",description:"Data collection, analysis and information services shaped around the needs of agricultural operations."},
-    {id:"supply-chain",title:"Supply chain coordination",description:"Connecting producers, warehousing, logistics and sales to support agricultural products from farm to table."}
+    {
+      "id": "commerce",
+      "title": "Short video & live commerce operations",
+      "description": "Content planning, filming, editing, account management, professional hosts and livestream delivery built around agricultural origins, product strengths and regional culture. Coordinated stores across platforms connect content with sales."
+    },
+    {
+      "id": "training",
+      "title": "Short video & commerce training for public organizations and businesses",
+      "description": "Training in short video creation, account management and live commerce for government agricultural departments, public institutions, agricultural businesses and cooperatives. Theory and hands-on practice help teams manage their own communications and online operations."
+    },
+    {
+      "id": "incubation",
+      "title": "Creator & host development",
+      "description": "Discover and develop local creators and hosts in Northeast China’s agricultural sector through personal positioning, content guidance, livestream training, account management and commercial introductions, connecting businesses and regional industries with talent."
+    },
+    {
+      "id": "supply-chain",
+      "title": "Supply chain integration & cross-sector partnerships",
+      "description": "Connect producers, warehousing, logistics and sales channels, coordinating product selection, quality control, shipping and fulfillment. Work with government organizations, agricultural businesses, tourism and cultural organizations, and platforms on joint marketing, channel partnerships and shared projects."
+    },
+    {
+      "id": "brand",
+      "title": "Brand strategy",
+      "description": "Agricultural brand positioning, visual identity development and regional brand planning establish a clear brand voice for content and marketing."
+    },
+    {
+      "id": "culture",
+      "title": "Cultural product development",
+      "description": "Develop distinctive cultural products inspired by Heilongjiang’s regional culture and agricultural specialties, creating new ways to express brands and collaborate."
+    },
+    {
+      "id": "traceability",
+      "title": "Digital traceability",
+      "description": "Implement agricultural traceability applications around practical business needs, using digital information to support product tracking and trust."
+    },
+    {
+      "id": "agricultural-data",
+      "title": "Agricultural data services",
+      "description": "Collect and analyze agricultural data and provide industry reference information to support agricultural operations and industry decisions."
+    }
   ],
-  cooperationScenarios: ["Regional agricultural brands", "Brand development", "Short video production", "Live commerce", "Cultural products", "Traceability applications", "Agricultural data", "Supply chain coordination"],
+  serviceGroups: [
+    {
+      "id": "core-services",
+      "title": "Four core business areas",
+      "description": "Our current business priorities span content operations, talent development and industry partnerships.",
+      "serviceIds": [
+        "commerce",
+        "training",
+        "incubation",
+        "supply-chain"
+      ]
+    },
+    {
+      "id": "support-services",
+      "title": "Four supporting services",
+      "description": "Brand strategy, cultural creativity and digital technology support the needs of our core business projects.",
+      "serviceIds": [
+        "brand",
+        "culture",
+        "traceability",
+        "agricultural-data"
+      ]
+    }
+  ],
+  cooperationScenarios: ["Regional agricultural brands", "Brand development", "Short video production", "Live commerce", "Cultural products", "Traceability applications", "Agricultural data", "Supply chain coordination", "Public-sector & business media and commerce training", "Creator & host development", "Agriculture, culture & tourism", "Joint marketing & channel partnerships"],
   team: {
     introduction: "Experienced media presenters and commerce hosts bring expertise in baby products, jewelry, beverages and food, supporting brands from content planning to live presentation and operations.",
     platforms:["Douyin","Kuaishou","WeChat Channels","Taobao"],
@@ -71,13 +128,231 @@ window.SITE_CONTENT_EN = {
     servicePrinciples:["Practical plans","Distinctive quality content","Conversion-focused operations","Technology suited to real needs","Long-term shared growth"]
   },
   serviceDetails: {
-    brand:{heading:"Give agricultural products a distinctive voice",items:["Agricultural brand positioning","Brand identity development","Agricultural brand IP","Integrated strategy rooted in regional and product character"],relatedScenarios:["Regional agricultural brands","Brand development"]},
-    content:{heading:"Make product value part of a compelling story",items:["Short video planning and production","Creative brand content","Visual communication assets","Content shaped around products and brand needs"],relatedScenarios:["Short video production","Brand communication"]},
-    commerce:{heading:"Connect content, hosts and sales channels",items:["Livestream content and scripts","Professional on-camera hosts","Audience interactions and promotions","Brand channels and new account launches","Brand events and campaigns","Coordinated multi-platform stores and channels"],platforms:["Douyin","Kuaishou","WeChat Channels","Taobao"],relatedScenarios:["Live commerce","Brand events","Local group buying"]},
-    culture:{heading:"Turn regional culture into product character",items:["Creative directions inspired by local culture","Cultural product development around agricultural specialties","Distinctive products through cultural expression"],relatedScenarios:["Cultural products","Regional agricultural brands"]},
-    traceability:{heading:"Build trust through product traceability",items:["Agricultural traceability technology promotion","Practical applications aligned with business needs","Digital information supporting product traceability"],relatedScenarios:["Traceability applications"]},
-    "agricultural-data":{heading:"Put agricultural data to work",items:["Agricultural data collection","Agricultural data analysis","Information services for operational needs"],relatedScenarios:["Agricultural data"]},
-    "supply-chain":{heading:"Connect farms with consumer markets",items:["Producer resource coordination","Warehousing and logistics connections","Sales-side coordination","Supply chain support for regional agricultural products"],relatedScenarios:["Supply chain coordination"]}
+    "training": {
+      "heading": "Put media and commerce skills into practice",
+      "items": [
+        "Short video scripting, filming and editing",
+        "Social media account management and brand communication",
+        "Livestream setup and agricultural product presentation",
+        "Platform rules and commerce fundamentals",
+        "Hands-on exercises based on agricultural scenarios"
+      ],
+      "relatedScenarios": [
+        "Public-sector & business media training",
+        "Commerce training for cooperatives",
+        "Local workforce development"
+      ],
+      "groups": [
+        {
+          "title": "Content creation courses",
+          "items": [
+            "Short video scripting, filming and editing",
+            "Social media account management and brand communication"
+          ]
+        },
+        {
+          "title": "Livestream & commerce courses",
+          "items": [
+            "Livestream setup and agricultural product presentation",
+            "Platform rules and commerce fundamentals"
+          ]
+        },
+        {
+          "title": "Hands-on practice",
+          "items": [
+            "Hands-on exercises based on agricultural scenarios"
+          ]
+        }
+      ]
+    },
+    "incubation": {
+      "heading": "Develop local hosts who understand agriculture and products",
+      "items": [
+        "Creator and host discovery and personal positioning",
+        "Short video content guidance",
+        "Practical agricultural livestream training",
+        "Account management and ongoing content planning",
+        "Commercial introductions and host partnerships"
+      ],
+      "relatedScenarios": [
+        "Local creator development",
+        "In-house host training",
+        "Regional agricultural host partnerships"
+      ],
+      "groups": [
+        {
+          "title": "Talent discovery & positioning",
+          "items": [
+            "Creator and host discovery and personal positioning"
+          ]
+        },
+        {
+          "title": "Content & account growth",
+          "items": [
+            "Short video content guidance",
+            "Account management and ongoing content planning"
+          ]
+        },
+        {
+          "title": "Live training & partnerships",
+          "items": [
+            "Practical agricultural livestream training",
+            "Commercial introductions and host partnerships"
+          ]
+        }
+      ]
+    },
+    "brand": {
+      "heading": "Give agricultural products a distinctive voice",
+      "items": [
+        "Agricultural brand positioning",
+        "Brand identity development",
+        "Agricultural brand IP",
+        "Integrated strategy rooted in regional and product character"
+      ],
+      "relatedScenarios": [
+        "Regional agricultural brands",
+        "Brand development"
+      ]
+    },
+    "commerce": {
+      "heading": "Connect content, hosts and sales channels",
+      "items": [
+        "Short video planning and production",
+        "Creative brand content",
+        "Visual communication assets",
+        "Content shaped around products and brand needs",
+        "Short video filming, editing and account management",
+        "Livestream content and scripts",
+        "Professional on-camera hosts",
+        "Audience interactions and promotions",
+        "Brand channels and new account launches",
+        "Brand events and campaigns",
+        "Coordinated multi-platform stores and channels"
+      ],
+      "platforms": [
+        "Douyin",
+        "Kuaishou",
+        "WeChat Channels",
+        "Taobao"
+      ],
+      "relatedScenarios": [
+        "Live commerce",
+        "Brand events",
+        "Local group buying"
+      ],
+      "groups": [
+        {
+          "title": "Content planning & production",
+          "items": [
+            "Short video planning and production",
+            "Creative brand content",
+            "Visual communication assets",
+            "Content shaped around products and brand needs"
+          ]
+        },
+        {
+          "title": "Account development & operations",
+          "items": [
+            "Short video filming, editing and account management",
+            "Brand channels and new account launches",
+            "Coordinated multi-platform stores and channels"
+          ]
+        },
+        {
+          "title": "Livestream delivery & sales",
+          "items": [
+            "Livestream content and scripts",
+            "Professional on-camera hosts",
+            "Audience interactions and promotions",
+            "Brand events and campaigns"
+          ]
+        }
+      ]
+    },
+    "culture": {
+      "heading": "Turn regional culture into product character",
+      "items": [
+        "Creative directions inspired by local culture",
+        "Cultural product development around agricultural specialties",
+        "Distinctive products through cultural expression"
+      ],
+      "relatedScenarios": [
+        "Cultural products",
+        "Regional agricultural brands"
+      ]
+    },
+    "traceability": {
+      "heading": "Build trust through product traceability",
+      "items": [
+        "Agricultural traceability technology promotion",
+        "Practical applications aligned with business needs",
+        "Digital information supporting product traceability"
+      ],
+      "relatedScenarios": [
+        "Traceability applications"
+      ]
+    },
+    "agricultural-data": {
+      "heading": "Put agricultural data to work",
+      "items": [
+        "Agricultural data collection",
+        "Agricultural data analysis",
+        "Information services for operational needs"
+      ],
+      "relatedScenarios": [
+        "Agricultural data"
+      ]
+    },
+    "supply-chain": {
+      "heading": "Connect producers, channels and partners to deliver shared projects",
+      "items": [
+        "Producer resource coordination",
+        "Warehousing and logistics connections",
+        "Sales-side coordination",
+        "Supply chain support for regional agricultural products",
+        "Product selection, quality control, shipping and fulfillment coordination",
+        "Regional agricultural brand partnerships",
+        "Agriculture, culture and tourism projects",
+        "Joint cultural product development",
+        "Joint marketing campaign planning",
+        "Channel resource sharing and collaborative projects"
+      ],
+      "relatedScenarios": [
+        "Supply chain coordination",
+        "Agriculture, culture & tourism",
+        "Joint marketing",
+        "Channel partnerships",
+        "Shared projects"
+      ],
+      "groups": [
+        {
+          "title": "Supply chain coordination",
+          "items": [
+            "Producer resource coordination",
+            "Warehousing and logistics connections",
+            "Supply chain support for regional agricultural products",
+            "Product selection, quality control, shipping and fulfillment coordination"
+          ]
+        },
+        {
+          "title": "Shared industry projects",
+          "items": [
+            "Regional agricultural brand partnerships",
+            "Agriculture, culture and tourism projects",
+            "Joint cultural product development"
+          ]
+        },
+        {
+          "title": "Channels & joint marketing",
+          "items": [
+            "Sales-side coordination",
+            "Joint marketing campaign planning",
+            "Channel resource sharing and collaborative projects"
+          ]
+        }
+      ]
+    }
   },
   anchorDetails:[
     {name:"Miaomiao",responsibilities:["Lead the company's live commerce business","Plan content and coordinate production","Present on camera","Apply media experience to content quality and presentation"],professionalBackground:["Former Harbin TV presenter","Director","Producer"]},
