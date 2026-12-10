@@ -75,3 +75,65 @@
 .support-grid{align-items:start}.support-capabilities{display:grid;gap:16px;margin-bottom:24px}.support-capabilities section{border-top:1px solid var(--line);padding-top:16px;scroll-margin-top:120px}.support-capabilities h4{font-size:17px;margin-bottom:8px}.support-capabilities p{font-size:14px;color:var(--muted);margin-bottom:8px}.support-capabilities a{font-size:13px}
 .business-flow-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0;counter-reset:flow}.business-flow-steps li{position:relative;padding:22px;background:var(--pale);border-radius:12px;color:var(--navy);font-weight:700;margin:0;counter-increment:flow}.business-flow-steps li:before{content:counter(flow,decimal-leading-zero);display:block;color:var(--teal);font-size:13px;margin-bottom:10px}.business-flow-steps li:not(:last-child):after{content:"→";position:absolute;right:-19px;top:40%;color:var(--teal)}
 @media(max-width:680px){.business-flow-steps{grid-template-columns:1fr;gap:24px}.business-flow-steps li:not(:last-child):after{content:"↓";right:50%;top:auto;bottom:-25px}.support-capabilities section{scroll-margin-top:100px}}
+
+/* 支撑体系上下排列，内部能力在宽屏下分为两列 */
+.support-grid {
+  grid-template-columns: 1fr;
+}
+
+.support-capabilities {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* 平板尺寸：主营业务卡片改为单列 */
+@media (min-width: 681px) and (max-width: 900px) {
+  .service-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 手机尺寸：支撑能力依次排列 */
+@media (max-width: 680px) {
+  .support-capabilities {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* 内页标题区采用首页配色 */
+.page-hero {
+  background: linear-gradient(
+    115deg, #061e42 0%, #07436b 60%, #008c98 100%
+  );
+  color: white;
+  border-bottom-color: transparent;
+}
+
+.page-hero h1 {
+  color: white;
+}
+
+.page-hero .eyebrow {
+  color: var(--mint);
+}
+
+.page-hero .lead,
+.page-hero .breadcrumbs {
+  color: #d1e3ec;
+}
+
+.page-hero .breadcrumbs a:hover {
+  color: var(--mint);
+}
+
+.page-hero .service-jump a {
+  color: white;
+  background: #ffffff12;
+  border-color: #ffffff70;
+}
+
+.page-hero .service-jump a:hover {
+  background: #ffffff25;
+  border-color: var(--mint);
+}
